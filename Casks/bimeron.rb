@@ -11,7 +11,7 @@ cask "bimeron" do
     skip "Prereleases are reviewed manually"
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Bimeron Direct.app"
 end

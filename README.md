@@ -6,6 +6,6 @@ Install the [Bimeron Direct 0.5.0 prerelease](https://github.com/bimeron/bimeron
 brew install --cask bimeron/tap/bimeron
 ```
 
-Open **Bimeron Direct** from Applications. When macOS asks for permission to add a VPN configuration, choose **Allow** to connect.
+Open **Bimeron Direct** from Applications. When macOS prompts you, approve the Bimeron system extension and allow the app to add a VPN configuration. Follow any instructions in System Settings.
 
 This tap pins the prerelease by version and SHA-256. New releases are reviewed manually.
