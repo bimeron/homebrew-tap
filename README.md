@@ -4,9 +4,10 @@ This tap installs Bimeron Direct on macOS and Bimeron Desktop on Ubuntu through
 Homebrew. Both VPN clients use [Bimeron Core](https://github.com/bimeron/bimeron-core)
 to connect using your access profile.
 
-[![Bimeron Direct 0.5.0 prerelease](https://img.shields.io/badge/0.5.0-prerelease-orange)](https://github.com/bimeron/bimeron-apple/releases/tag/v0.5.0)
+[![Bimeron Direct 0.5.0 prerelease](https://img.shields.io/badge/Bimeron_Direct-0.5.0_prerelease-orange)](https://github.com/bimeron/bimeron-apple/releases/tag/v0.5.0)
 [![macOS 14 or later](https://img.shields.io/badge/macOS-14%2B-blue)](#requirements)
 [![Universal 2](https://img.shields.io/badge/Universal_2-Apple_silicon_%2B_Intel-lightgrey)](#requirements)
+[![Ubuntu 22.04 or later on amd64 and arm64](https://img.shields.io/badge/Ubuntu_22.04%2B-amd64_%2B_arm64-blue)](#requirements)
 
 **Start here:** [Install](#install) · [First connection](#first-connection) · [Update](#update) · [Uninstall](#uninstall) · [Cask](Casks/bimeron.rb)
 
