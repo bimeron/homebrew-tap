@@ -1,6 +1,4 @@
 cask "bimeron" do
-  desc "VPN client"
-
   on_macos do
     version "0.5.0,8"
     sha256 "e2ae85ca47844351a52a156cdfdc49fc825cb18c28b0eb0b372e0311da29a24b"
@@ -13,7 +11,6 @@ cask "bimeron" do
 
     app "Bimeron Direct.app"
   end
-
   on_linux do
     arch arm: "arm64", intel: "amd64"
 
@@ -26,17 +23,21 @@ cask "bimeron" do
     homepage "https://github.com/bimeron/bimeron-desktop"
 
     container type: :naked
+
     installer script: {
       executable: "/usr/bin/apt-get",
       args:       ["install", "-y", "#{staged_path}/bimeron-desktop-#{version}-linux-#{arch}.deb"],
       sudo:       true,
     }
+
     uninstall script: {
       executable: "/usr/bin/apt-get",
       args:       ["remove", "-y", "bimeron-desktop"],
       sudo:       true,
     }
   end
+
+  desc "VPN client"
 
   livecheck do
     skip "Prereleases are reviewed manually"
