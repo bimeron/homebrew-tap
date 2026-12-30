@@ -2,10 +2,10 @@ cask "bimeron" do
   desc "VPN client"
 
   on_macos do
-    version "0.5.0"
-    sha256 "3a11759468ea23469e33ff17d6b5d39e354dbbd5352292b1a7abead6f514981c"
+    version "0.5.0,8"
+    sha256 "e2ae85ca47844351a52a156cdfdc49fc825cb18c28b0eb0b372e0311da29a24b"
 
-    url "https://github.com/bimeron/bimeron-apple/releases/download/v#{version}/bimeron-macos-#{version}.dmg"
+    url "https://github.com/bimeron/bimeron-apple/releases/download/v#{version.csv.first}/bimeron-macos-#{version.csv.first}.dmg"
     name "Bimeron Direct"
     homepage "https://github.com/bimeron/bimeron-apple"
 
